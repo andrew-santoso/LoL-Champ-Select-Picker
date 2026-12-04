@@ -10,6 +10,8 @@ import SwiftUI
 struct ContentView: View {
     
     let search: ChampionSearch
+    let champPoolStore: ChampPoolStore
+    
     @State private var isDrawerOpen = false
     @State private var page: Page = .champSelect
     
@@ -29,7 +31,7 @@ struct ContentView: View {
                         isDrawerOpen.toggle()
                     }
                 case .champPool:
-                    ChampPoolView {
+                    ChampPoolView(search: search, champPoolStore: champPoolStore) {
                         isDrawerOpen.toggle()
                     }
                 }

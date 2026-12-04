@@ -6,23 +6,33 @@
 //
 
 import SwiftUI
+import SwiftData
 
 @main
 struct RootView: App {
     
     private let search: ChampionSearch
+    private let champPoolStore: ChampPoolStore
+    private let container: ModelContainer
     
     init() {
         let repository = BundledChampionRepository()
+        let champions = repository.allChampions()
+        
         search = ChampionSearch(
             champions: repository.allChampions(),
             aliases: repository.allAliases()
         )
+        
+        let container = try! ModelContainer(for: ChampionPoolEntry.self)
+        self.container = container
+    
+        champPoolStore = ChampPoolStore(context: container.mainContext, champions: champions)
     }
     
     var body: some Scene {
         WindowGroup {
-            ContentView(search: search)
+            ContentView(search: search, champPoolStore: champPoolStore)
         }
     }
 }
