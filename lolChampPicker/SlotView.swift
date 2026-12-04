@@ -25,16 +25,17 @@ struct SlotView: View {
                     .lineLimit(1)
             }
             .frame(maxWidth: .infinity)
+            .contentShape(.rect)
         }
         .buttonStyle(.plain)
     }
     
     @ViewBuilder
     private var ring: some View {
-        if name != nil {
-            Circle().strokeBorder(Color.accentColor.opacity(0.4), lineWidth: 0.5)
-        } else if isCurrent {
+        if isCurrent {
             Circle().strokeBorder(Color.accentColor, lineWidth: 2)
+        } else if name != nil {
+            Circle().strokeBorder(Color.accentColor.opacity(0.4), lineWidth: 0.5)
         } else {
             Circle().strokeBorder(Color.secondary, style: StrokeStyle(lineWidth: 1, dash: [4]))
         }
@@ -42,7 +43,7 @@ struct SlotView: View {
     
     private var circle: some View {
         Circle()
-            .fill(name == "" ? Color.clear : Color.accentColor.opacity(0.15))
+            .fill(name == nil ? Color.clear : Color.accentColor.opacity(0.15))
             .frame(width: size, height: size)
             .overlay { ring }
             .overlay {

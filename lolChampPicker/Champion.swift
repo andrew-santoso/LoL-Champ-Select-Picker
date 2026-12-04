@@ -7,6 +7,12 @@
 
 import Foundation
 
-enum Champion: String, CaseIterable {
-    case temp
+nonisolated struct Champion: Identifiable, Codable, Hashable {
+    let id: String
+    let name: String
+}
+
+nonisolated struct ChampionFile: Codable {
+    let version: String
+    let champions: [Champion]
 }

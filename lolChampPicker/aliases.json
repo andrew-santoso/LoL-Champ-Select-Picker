@@ -1,0 +1,108 @@
+{
+  "aliases": {
+    "MissFortune": [
+      "mf"
+    ],
+    "TwistedFate": [
+      "tf"
+    ],
+    "JarvanIV": [
+      "j4"
+    ],
+    "MasterYi": [
+      "yi"
+    ],
+    "Leblanc": [
+      "lb",
+      "flash"
+    ],
+    "AurelionSol": [
+      "asol"
+    ],
+    "Nunu": [
+      "willump"
+    ],
+    "MonkeyKing": [
+      "wk"
+    ],
+    "DrMundo": [
+      "mundo"
+    ],
+    "KogMaw": [
+      "kog"
+    ],
+    "RekSai": [
+      "reksai"
+    ],
+    "TahmKench": [
+      "tk",
+      "tahm"
+    ],
+    "XinZhao": [
+      "xin"
+    ],
+    "LeeSin": [
+      "lee"
+    ],
+    "Heimerdinger": [
+      "heimer",
+      "donger"
+    ],
+    "Cassiopeia": [
+      "cass"
+    ],
+    "Fiddlesticks": [
+      "fiddle",
+      "fid"
+    ],
+    "Nautilus": [
+      "naut"
+    ],
+    "Malphite": [
+      "malph"
+    ],
+    "Morgana": [
+      "morg"
+    ],
+    "Katarina": [
+      "kat"
+    ],
+    "Tryndamere": [
+      "trynd",
+      "trynda"
+    ],
+    "Volibear": [
+      "voli"
+    ],
+    "Warwick": [
+      "ww"
+    ],
+    "Zilean": [
+      "zil"
+    ],
+    "Gangplank": [
+      "gp"
+    ],
+    "Renekton": [
+      "renek"
+    ],
+    "Evelynn": [
+      "eve"
+    ],
+    "Kayn": [
+      "kain"
+    ],
+    "Ezreal": [
+      "ez"
+    ],
+    "Vladimir": [
+      "vlad"
+    ],
+    "Blitzcrank": [
+      "blitz"
+    ],
+    "Alistar": [
+      "ali"
+    ]
+  }
+}

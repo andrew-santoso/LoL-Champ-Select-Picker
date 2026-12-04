@@ -9,15 +9,17 @@ import SwiftUI
 
 struct EnemySlotsView: View {
     
-    var slots: [String?]
+    var slots: [Champion?]
+    let currentIndex: Int?
+    let onSelect: (Int) -> Void
     
     var body: some View {
         HStack(spacing: 14) {
             ForEach(slots.indices, id: \.self) { index in
                 SlotView(
-                    name: slots[index],
-                    isCurrent: index == slots.firstIndex(of: nil)) {
-                    // TODO: Move selected to the next one
+                    name: slots[index]?.name,
+                    isCurrent: index == currentIndex) {
+                    onSelect(index)
                 }
             }
         }

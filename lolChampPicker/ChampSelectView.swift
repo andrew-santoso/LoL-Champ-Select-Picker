@@ -9,7 +9,7 @@ import SwiftUI
 
 // TODO: Remove
 class MockData {
-    static let mockEnemySlotsView: [String] = ["Lee Sin", "Leona", "Kennen", "", ""]
+    static let mockEnemySlotsNames: [String] = ["Lee Sin", "Leona", "Kennen", "", ""]
     static let mockRecommendations: [Recommendation] = [
         Recommendation(id: "Ahri", name: "Ahri", score: 3,
                        reasons: ["Counters Zed", "Good vs Lee Sin"]),
@@ -22,28 +22,43 @@ class MockData {
 
 struct ChampSelectView: View {
     
+    let search: ChampionSearch
+    let onMenuTap: () -> Void
+    
+    var matches: [Champion] { search.matches(for: query).filter { !enemyChampions.contains($0) }}
+    
     @State var selection: Role = .mid
+    @State private var query =  ""
+    @State private var enemyChampions: [Champion?] = Array(repeating: nil, count: 5)
+    @State private var editingIndex: Int? = nil
+    @FocusState private var isSearchFieldFocused: Bool
+    
+    private var currentIndex: Int? {
+        editingIndex ?? enemyChampions.firstIndex(of: nil)
+    }
     
     var body: some View {
         NavigationStack {
             VStack(spacing: 14) {
                 RoleBar(selection: $selection)
-                EnemySlotsView(slots: MockData.mockEnemySlotsView)
-                RecommendationsView(recommendations: MockData.mockRecommendations)
-                
-                // TODO: Remove
-                Spacer()
+                EnemySlotsView(slots: enemyChampions, currentIndex: currentIndex, onSelect: select)
+                if !query.isEmpty {
+                    SearchResultsView(champions: matches, onPick: pick)
+                } else {
+                    RecommendationsView(recommendations: MockData.mockRecommendations)
+                }
             }
+            .frame(maxHeight: .infinity, alignment: .top)
             .padding(.horizontal)
+            .safeAreaInset(edge: .bottom) {
+                SearchField(text: $query, isFocused: $isSearchFieldFocused)
+            }
             .navigationTitle("Champ Select")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
-                ToolbarItem(placement: .topBarLeading) {
-                    Button {
-                        // TODO: Slide Out Later
-                    } label: {
-                        Image(systemName: "line.3.horizontal")
-                    }
+                HamburgerMenuButton {
+                    isSearchFieldFocused = false
+                    onMenuTap()
                 }
                 
                 ToolbarItem(placement: .topBarTrailing) {
@@ -53,5 +68,19 @@ struct ChampSelectView: View {
                 }
             }
         }
+    }
+    
+    private func select(slot index: Int) {
+        editingIndex = index
+        query = ""
+        isSearchFieldFocused = true
+    }
+    
+    private func pick(_ champion: Champion) {
+        guard let index = currentIndex else { return } // all five filled
+        enemyChampions[index] = champion
+        editingIndex = nil
+        query = ""
+        isSearchFieldFocused = enemyChampions.contains(nil)
     }
 }

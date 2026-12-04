@@ -9,9 +9,20 @@ import SwiftUI
 
 @main
 struct RootView: App {
+    
+    private let search: ChampionSearch
+    
+    init() {
+        let repository = BundledChampionRepository()
+        search = ChampionSearch(
+            champions: repository.allChampions(),
+            aliases: repository.allAliases()
+        )
+    }
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ContentView(search: search)
         }
     }
 }
