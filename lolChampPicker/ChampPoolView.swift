@@ -65,11 +65,6 @@ struct ChampPoolView: View {
         }
     }
     
-//    private func select(slot index: Int) {
-//        query = ""
-//        isSearchFieldFocused = true
-//    }
-    
     private func pick(_ champion: Champion) {
         champPoolStore.add(champion, to: selection)
         query = ""
