@@ -23,25 +23,19 @@ class MockData {
 struct ChampSelectView: View {
     
     let search: ChampionSearch
+    @Bindable var champSelectModel: ChampSelectModel
     let onMenuTap: () -> Void
     
-    var matches: [Champion] { search.matches(for: query).filter { !enemyChampions.contains($0) }}
+    var matches: [Champion] { search.matches(for: query).filter { !champSelectModel.enemyChampions.contains($0) }}
     
-    @State var selection: Role = .mid
     @State private var query =  ""
-    @State private var enemyChampions: [Champion?] = Array(repeating: nil, count: 5)
-    @State private var editingIndex: Int? = nil
     @FocusState private var isSearchFieldFocused: Bool
-    
-    private var currentIndex: Int? {
-        editingIndex ?? enemyChampions.firstIndex(of: nil)
-    }
     
     var body: some View {
         NavigationStack {
             VStack(spacing: 14) {
-                RoleBar(selection: $selection)
-                EnemySlotsView(slots: enemyChampions, currentIndex: currentIndex, onSelect: select)
+                RoleBar(selection: $champSelectModel.selectedRole)
+                EnemySlotsView(slots: champSelectModel.enemyChampions, currentIndex: champSelectModel.currentIndex, onSelect: select)
                 if !query.isEmpty {
                     SearchResultsView(champions: matches, onPick: pick)
                 } else {
@@ -63,7 +57,9 @@ struct ChampSelectView: View {
                 
                 ToolbarItem(placement: .topBarTrailing) {
                     Button("New Game") {
-                        // TODO: Finish later
+                        champSelectModel.reset()
+                        query = ""
+                        isSearchFieldFocused = true
                     }
                 }
             }
@@ -71,16 +67,14 @@ struct ChampSelectView: View {
     }
     
     private func select(slot index: Int) {
-        editingIndex = index
+        champSelectModel.select(slot: index)
         query = ""
         isSearchFieldFocused = true
     }
     
     private func pick(_ champion: Champion) {
-        guard let index = currentIndex else { return } // all five filled
-        enemyChampions[index] = champion
-        editingIndex = nil
+        champSelectModel.pick(champion)
         query = ""
-        isSearchFieldFocused = enemyChampions.contains(nil)
+        isSearchFieldFocused = champSelectModel.enemyChampions.contains(nil)
     }
 }

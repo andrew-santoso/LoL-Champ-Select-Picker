@@ -14,6 +14,7 @@ struct RootView: App {
     private let search: ChampionSearch
     private let champPoolStore: ChampPoolStore
     private let container: ModelContainer
+    private let champSelectModel: ChampSelectModel
     
     init() {
         let repository = BundledChampionRepository()
@@ -28,11 +29,16 @@ struct RootView: App {
         self.container = container
     
         champPoolStore = ChampPoolStore(context: container.mainContext, champions: champions)
+        champSelectModel = ChampSelectModel()
     }
     
     var body: some Scene {
         WindowGroup {
-            ContentView(search: search, champPoolStore: champPoolStore)
+            ContentView(
+                search: search,
+                champPoolStore: champPoolStore,
+                champSelectModel: champSelectModel
+            )
         }
     }
 }
