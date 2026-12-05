@@ -1,0 +1,866 @@
+[
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 1,
+    "secs": 9.1,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Chogath",
+      "Brand"
+    ],
+    "order": [
+      "Chogath",
+      "Ziggs",
+      "Mel",
+      "Lux",
+      "Brand"
+    ],
+    "scores": [
+      [
+        "Chogath",
+        6.0
+      ],
+      [
+        "Ziggs",
+        5.8
+      ],
+      [
+        "Mel",
+        5.0
+      ],
+      [
+        "Lux",
+        4.6
+      ],
+      [
+        "Brand",
+        4.2
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 2,
+    "secs": 8.7,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Chogath",
+      "Brand"
+    ],
+    "order": [
+      "Mel",
+      "Chogath",
+      "Ziggs",
+      "Lux",
+      "Brand"
+    ],
+    "scores": [
+      [
+        "Mel",
+        5.4
+      ],
+      [
+        "Chogath",
+        5.4
+      ],
+      [
+        "Ziggs",
+        4.4
+      ],
+      [
+        "Lux",
+        4.4
+      ],
+      [
+        "Brand",
+        4.4
+      ]
+    ],
+    "complete": true,
+    "passed": false,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 3,
+    "secs": 8.4,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Cho'Gath",
+      "Brand"
+    ],
+    "order": [
+      "Ziggs",
+      "Mel",
+      "Lux",
+      "Chogath",
+      "Brand"
+    ],
+    "scores": [
+      [
+        "Ziggs",
+        7.2
+      ],
+      [
+        "Mel",
+        6.6
+      ],
+      [
+        "Lux",
+        5.6
+      ],
+      [
+        "Chogath",
+        5.6
+      ],
+      [
+        "Brand",
+        5.2
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 4,
+    "secs": 8.4,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Chogath",
+      "Brand"
+    ],
+    "order": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Brand",
+      "Chogath"
+    ],
+    "scores": [
+      [
+        "Ziggs",
+        6.6
+      ],
+      [
+        "Lux",
+        6.0
+      ],
+      [
+        "Mel",
+        6.0
+      ],
+      [
+        "Brand",
+        5.8
+      ],
+      [
+        "Chogath",
+        5.0
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 5,
+    "secs": 10.1,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Chogath",
+      "Brand"
+    ],
+    "order": [
+      "Mel",
+      "Ziggs",
+      "Brand",
+      "Lux",
+      "Chogath"
+    ],
+    "scores": [
+      [
+        "Mel",
+        6.0
+      ],
+      [
+        "Ziggs",
+        5.4
+      ],
+      [
+        "Brand",
+        5.0
+      ],
+      [
+        "Lux",
+        4.4
+      ],
+      [
+        "Chogath",
+        4.2
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 6,
+    "secs": 7.4,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Chogath",
+      "Brand"
+    ],
+    "order": [
+      "Mel",
+      "Chogath",
+      "Brand",
+      "Ziggs",
+      "Lux"
+    ],
+    "scores": [
+      [
+        "Mel",
+        5.6
+      ],
+      [
+        "Chogath",
+        5.6
+      ],
+      [
+        "Brand",
+        5.2
+      ],
+      [
+        "Ziggs",
+        4.6
+      ],
+      [
+        "Lux",
+        4.6
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 7,
+    "secs": 8.0,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Cho'Gath",
+      "Brand"
+    ],
+    "order": [
+      "Chogath",
+      "Ziggs",
+      "Mel",
+      "Brand",
+      "Lux"
+    ],
+    "scores": [
+      [
+        "Chogath",
+        6.4
+      ],
+      [
+        "Ziggs",
+        4.6
+      ],
+      [
+        "Mel",
+        4.6
+      ],
+      [
+        "Brand",
+        4.0
+      ],
+      [
+        "Lux",
+        3.6
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 8,
+    "secs": 9.2,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Chogath",
+      "Brand"
+    ],
+    "order": [
+      "Ziggs",
+      "Brand",
+      "Mel",
+      "Chogath",
+      "Lux"
+    ],
+    "scores": [
+      [
+        "Ziggs",
+        7.0
+      ],
+      [
+        "Brand",
+        7.0
+      ],
+      [
+        "Mel",
+        6.0
+      ],
+      [
+        "Chogath",
+        5.6
+      ],
+      [
+        "Lux",
+        5.0
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 9,
+    "secs": 5.2,
+    "returned_ids": [
+      "Lux",
+      "Brand"
+    ],
+    "order": [
+      "Lux",
+      "Brand"
+    ],
+    "scores": [
+      [
+        "Lux",
+        5.2
+      ],
+      [
+        "Brand",
+        4.4
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 10,
+    "secs": 6.4,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Cho'Gath",
+      "Brand"
+    ],
+    "order": [
+      "Ziggs",
+      "Chogath",
+      "Brand",
+      "Lux",
+      "Mel"
+    ],
+    "scores": [
+      [
+        "Ziggs",
+        6.0
+      ],
+      [
+        "Chogath",
+        6.0
+      ],
+      [
+        "Brand",
+        6.0
+      ],
+      [
+        "Lux",
+        5.0
+      ],
+      [
+        "Mel",
+        5.0
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 1,
+    "secs": 9.0,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Chogath",
+      "Brand"
+    ],
+    "order": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Brand",
+      "Chogath"
+    ],
+    "scores": [
+      [
+        "Ziggs",
+        6.2
+      ],
+      [
+        "Lux",
+        5.2
+      ],
+      [
+        "Mel",
+        5.2
+      ],
+      [
+        "Brand",
+        5.2
+      ],
+      [
+        "Chogath",
+        4.0
+      ]
+    ],
+    "complete": true,
+    "passed": false,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 2,
+    "secs": 8.9,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Chogath",
+      "Brand"
+    ],
+    "order": [
+      "Ziggs",
+      "Mel",
+      "Chogath",
+      "Lux",
+      "Brand"
+    ],
+    "scores": [
+      [
+        "Ziggs",
+        5.6
+      ],
+      [
+        "Mel",
+        5.6
+      ],
+      [
+        "Chogath",
+        5.4
+      ],
+      [
+        "Lux",
+        5.0
+      ],
+      [
+        "Brand",
+        4.6
+      ]
+    ],
+    "complete": true,
+    "passed": false,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 3,
+    "secs": 7.9,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Cho'Gath",
+      "Brand"
+    ],
+    "order": [
+      "Ziggs",
+      "Mel",
+      "Chogath",
+      "Lux",
+      "Brand"
+    ],
+    "scores": [
+      [
+        "Ziggs",
+        6.0
+      ],
+      [
+        "Mel",
+        6.0
+      ],
+      [
+        "Chogath",
+        6.0
+      ],
+      [
+        "Lux",
+        5.8
+      ],
+      [
+        "Brand",
+        5.8
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 4,
+    "secs": 7.9,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Chogath",
+      "Brand"
+    ],
+    "order": [
+      "Ziggs",
+      "Mel",
+      "Brand",
+      "Lux",
+      "Chogath"
+    ],
+    "scores": [
+      [
+        "Ziggs",
+        6.4
+      ],
+      [
+        "Mel",
+        6.4
+      ],
+      [
+        "Brand",
+        6.4
+      ],
+      [
+        "Lux",
+        5.8
+      ],
+      [
+        "Chogath",
+        5.6
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 5,
+    "secs": 7.0,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Cho'Gath",
+      "Brand"
+    ],
+    "order": [
+      "Mel",
+      "Ziggs",
+      "Lux",
+      "Chogath",
+      "Brand"
+    ],
+    "scores": [
+      [
+        "Mel",
+        6.6
+      ],
+      [
+        "Ziggs",
+        5.2
+      ],
+      [
+        "Lux",
+        4.6
+      ],
+      [
+        "Chogath",
+        4.6
+      ],
+      [
+        "Brand",
+        4.6
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 6,
+    "secs": 7.5,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Chogath",
+      "Brand"
+    ],
+    "order": [
+      "Brand",
+      "Ziggs",
+      "Mel",
+      "Lux",
+      "Chogath"
+    ],
+    "scores": [
+      [
+        "Brand",
+        5.2
+      ],
+      [
+        "Ziggs",
+        5.0
+      ],
+      [
+        "Mel",
+        5.0
+      ],
+      [
+        "Lux",
+        4.6
+      ],
+      [
+        "Chogath",
+        4.6
+      ]
+    ],
+    "complete": true,
+    "passed": false,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 7,
+    "secs": 6.4,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Chogath",
+      "Brand"
+    ],
+    "order": [
+      "Chogath",
+      "Mel",
+      "Ziggs",
+      "Lux",
+      "Brand"
+    ],
+    "scores": [
+      [
+        "Chogath",
+        6.0
+      ],
+      [
+        "Mel",
+        5.0
+      ],
+      [
+        "Ziggs",
+        4.0
+      ],
+      [
+        "Lux",
+        4.0
+      ],
+      [
+        "Brand",
+        4.0
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 8,
+    "secs": 8.7,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Chogath",
+      "Brand"
+    ],
+    "order": [
+      "Brand",
+      "Mel",
+      "Ziggs",
+      "Lux",
+      "Chogath"
+    ],
+    "scores": [
+      [
+        "Brand",
+        7.6
+      ],
+      [
+        "Mel",
+        6.6
+      ],
+      [
+        "Ziggs",
+        6.0
+      ],
+      [
+        "Lux",
+        6.0
+      ],
+      [
+        "Chogath",
+        5.6
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 9,
+    "secs": 4.7,
+    "returned_ids": [
+      "Lux",
+      "Brand"
+    ],
+    "order": [
+      "Brand",
+      "Lux"
+    ],
+    "scores": [
+      [
+        "Brand",
+        4.8
+      ],
+      [
+        "Lux",
+        4.6
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  },
+  {
+    "version": "B",
+    "effort": "low",
+    "case": 10,
+    "secs": 6.1,
+    "returned_ids": [
+      "Ziggs",
+      "Lux",
+      "Mel",
+      "Cho'Gath",
+      "Brand"
+    ],
+    "order": [
+      "Mel",
+      "Ziggs",
+      "Chogath",
+      "Lux",
+      "Brand"
+    ],
+    "scores": [
+      [
+        "Mel",
+        7.0
+      ],
+      [
+        "Ziggs",
+        6.4
+      ],
+      [
+        "Chogath",
+        6.0
+      ],
+      [
+        "Lux",
+        5.4
+      ],
+      [
+        "Brand",
+        4.4
+      ]
+    ],
+    "complete": true,
+    "passed": true,
+    "invented": []
+  }
+]

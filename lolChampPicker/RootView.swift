@@ -32,7 +32,11 @@ struct RootView: App {
         champPoolStore = ChampPoolStore(context: container.mainContext, champions: champions)
         champSelectModel = ChampSelectModel()
         
-        recommendationModel = RecommendationModel(provider: MockRecommendationProvider())
+        recommendationModel = RecommendationModel(provider: OpenAIRecommendationProvider(
+            apiKey: Secrets.openAIKey,
+            model: .gpt6Luna,
+            reasoningEffort: .low
+        ))
     }
     
     var body: some Scene {
