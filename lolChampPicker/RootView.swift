@@ -15,6 +15,7 @@ struct RootView: App {
     private let champPoolStore: ChampPoolStore
     private let container: ModelContainer
     private let champSelectModel: ChampSelectModel
+    private let recommendationModel: RecommendationModel
     
     init() {
         let repository = BundledChampionRepository()
@@ -30,6 +31,8 @@ struct RootView: App {
     
         champPoolStore = ChampPoolStore(context: container.mainContext, champions: champions)
         champSelectModel = ChampSelectModel()
+        
+        recommendationModel = RecommendationModel(provider: MockRecommendationProvider())
     }
     
     var body: some Scene {
@@ -37,7 +40,8 @@ struct RootView: App {
             ContentView(
                 search: search,
                 champPoolStore: champPoolStore,
-                champSelectModel: champSelectModel
+                champSelectModel: champSelectModel,
+                recommendationModel: recommendationModel
             )
         }
     }

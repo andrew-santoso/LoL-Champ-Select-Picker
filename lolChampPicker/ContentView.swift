@@ -12,6 +12,7 @@ struct ContentView: View {
     let search: ChampionSearch
     let champPoolStore: ChampPoolStore
     let champSelectModel: ChampSelectModel
+    let recommendationModel: RecommendationModel
     
     @State private var isDrawerOpen = false
     @State private var page: Page = .champSelect
@@ -28,7 +29,12 @@ struct ContentView: View {
             content: {
                 switch page {
                 case .champSelect:
-                    ChampSelectView(search: search, champSelectModel: champSelectModel) {
+                    ChampSelectView(
+                        search: search,
+                        champSelectModel: champSelectModel,
+                        champPoolStore: champPoolStore,
+                        recommendationModel: recommendationModel
+                    ) {
                         isDrawerOpen.toggle()
                     }
                 case .champPool:

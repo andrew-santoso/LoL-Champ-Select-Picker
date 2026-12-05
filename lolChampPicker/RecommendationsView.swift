@@ -9,9 +9,27 @@ import SwiftUI
 
 struct RecommendationsView: View {
     
-    let recommendations: [Recommendation]
+    let state: RecommendationState
+    let canRun: Bool
+    let onGo: () -> Void
     
     var body: some View {
+        switch state {
+        case .idle:
+            GoButton(isLoading: false, action: onGo).disabled(!canRun)
+        case .loading:
+            GoButton(isLoading: true, action: onGo)
+        case .loaded(let recommendations):
+            list(recommendations)
+        case .failed(let message):
+            VStack(spacing: 12) {
+                Text(message).foregroundStyle(.secondary)
+                GoButton(isLoading: false, action: onGo)
+            }
+        }
+    }
+    
+    private func list(_ recommendations: [Recommendation]) -> some View {
         VStack(alignment: .leading, spacing: 8) {
             Text("Recommended Champs")
             ForEach(recommendations) { recommendation in
@@ -22,8 +40,4 @@ struct RecommendationsView: View {
         .frame(maxWidth: .infinity, alignment: .leading)
         .background(.quaternary, in: .rect(cornerRadius: 12))
     }
-}
-
-#Preview("Filled Recommendations View") {
-    RecommendationsView(recommendations: MockData.mockRecommendations)
 }

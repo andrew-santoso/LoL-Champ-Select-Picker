@@ -24,12 +24,26 @@ struct ChampSelectView: View {
     
     let search: ChampionSearch
     @Bindable var champSelectModel: ChampSelectModel
+    let champPoolStore: ChampPoolStore
+    let recommendationModel: RecommendationModel
     let onMenuTap: () -> Void
     
     var matches: [Champion] { search.matches(for: query).filter { !champSelectModel.enemyChampions.contains($0) }}
     
     @State private var query =  ""
     @FocusState private var isSearchFieldFocused: Bool
+    
+    private var enemies: [Champion] {
+        champSelectModel.enemyChampions.compactMap { $0 }
+    }
+    
+    private var pool: [Champion] {
+        champPoolStore.champions(for: champSelectModel.selectedRole)
+    }
+    
+    private var canRun: Bool {
+        !enemies.isEmpty && !pool.isEmpty
+    }
     
     var body: some View {
         NavigationStack {
@@ -47,7 +61,11 @@ struct ChampSelectView: View {
                 if !query.isEmpty {
                     SearchResultsView(champions: matches, onPick: pick)
                 } else {
-                    RecommendationsView(recommendations: MockData.mockRecommendations)
+                    RecommendationsView(
+                        state: recommendationModel.state,
+                        canRun: canRun,
+                        onGo: go
+                    )
                 }
             }
             .frame(maxHeight: .infinity, alignment: .top)
@@ -57,6 +75,9 @@ struct ChampSelectView: View {
             }
             .navigationTitle("Champ Select")
             .navigationBarTitleDisplayMode(.inline)
+            .onChange(of: champSelectModel.enemyChampions) { recommendationModel.reset() }
+            .onChange(of: champSelectModel.laneOpponentIndex) { recommendationModel.reset() }
+            .onChange(of: champSelectModel.selectedRole) { recommendationModel.reset() }
             .toolbar {
                 HamburgerMenuButton {
                     isSearchFieldFocused = false
@@ -72,6 +93,17 @@ struct ChampSelectView: View {
                 }
             }
         }
+    }
+
+    private func go() {
+        let laneOpponent = champSelectModel.laneOpponentIndex
+            .flatMap { champSelectModel.enemyChampions[$0] }
+        recommendationModel.run(RecommendationRequest(
+            role: champSelectModel.selectedRole,
+            champPool: pool,
+            enemies: enemies,
+            laneOpponent: laneOpponent
+        ))
     }
     
     private func select(slot index: Int) {
