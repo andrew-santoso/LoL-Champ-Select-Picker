@@ -35,7 +35,15 @@ struct ChampSelectView: View {
         NavigationStack {
             VStack(spacing: 14) {
                 RoleBar(selection: $champSelectModel.selectedRole)
-                EnemySlotsView(slots: champSelectModel.enemyChampions, currentIndex: champSelectModel.currentIndex, onSelect: select)
+                
+                EnemySlotsView(
+                    slots: champSelectModel.enemyChampions,
+                    currentIndex: champSelectModel.currentIndex,
+                    laneOpponentIndex: champSelectModel.laneOpponentIndex,
+                    onSelect: select) { index in
+                        champSelectModel.toggleLaneOpponent(slot: index)
+                    }
+                
                 if !query.isEmpty {
                     SearchResultsView(champions: matches, onPick: pick)
                 } else {

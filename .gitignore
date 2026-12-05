@@ -4,3 +4,6 @@ xcuserdata/
 build/
 DerivedData/
 .build/
+
+# Secrets (API keys) - never commit
+lolChampPicker/Secrets.swift

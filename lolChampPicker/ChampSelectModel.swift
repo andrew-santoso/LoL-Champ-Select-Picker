@@ -14,9 +14,14 @@ final class ChampSelectModel {
     var selectedRole: Role = .mid
     var enemyChampions: [Champion?] = Array(repeating: nil, count: 5)
     var editingIndex: Int? = nil
+    var laneOpponentIndex: Int? = nil
     
     var currentIndex: Int? {
         editingIndex ?? enemyChampions.firstIndex(of: nil)
+    }
+    
+    func toggleLaneOpponent(slot index: Int) {
+        laneOpponentIndex = (laneOpponentIndex == index) ? nil : index
     }
     
     func select(slot index: Int) {
@@ -33,5 +38,6 @@ final class ChampSelectModel {
         selectedRole = .mid
         enemyChampions = Array(repeating: nil, count: 5)
         editingIndex = nil
+        laneOpponentIndex = nil
     }
 }
